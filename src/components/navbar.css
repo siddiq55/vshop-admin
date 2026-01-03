@@ -1,0 +1,29 @@
+ .navbar {
+ height: 60px;
+ background-color: #ffffff;
+ color: rgb(0, 0, 0);
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ padding: 0 30px;
+ box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+ }
+ .nav-left {
+ font-size: 22px;
+ font-weight: bold;
+ letter-spacing: 1px;
+ }
+ .nav-right .nav-btn {
+ background: transparent;
+ border: 1px solid rgb(64, 63, 63);
+ color: rgb(0, 0, 0);
+ margin-left: 15px;
+ padding: 8px 16px;
+border-radius: 6px;
+ cursor: pointer;
+ transition: all 0.3s ease;
+ }
+ .nav-right .nav-btn:hover {
+ background-color: rgb(0, 0, 0);
+ color: #ffffff;
+ }
