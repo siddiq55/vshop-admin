@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./AddProduct.css";
+import { BASE_URL } from "../api.js";
 
 function AddProduct() {
   const [name, setName] = useState("");
@@ -22,7 +23,7 @@ function AddProduct() {
       const imgForm = new FormData();
       imgForm.append("image", image);
       
-      const uploadRes = await fetch("https://vshop-backend-g1e4-qnp2u77tm.vercel.app/upload", {
+      const uploadRes = await fetch(`${BASE_URL}/upload`, {
         method: "POST",
         body: imgForm,
       });
@@ -46,7 +47,7 @@ function AddProduct() {
         imageUrl  // ✅ Matches backend field name
       };
 
-      const addRes = await fetch("https://vshop-backend-g1e4-qnp2u77tm.vercel.app/addproduct", {
+      const addRes = await fetch(`${BASE_URL}/addproduct`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"

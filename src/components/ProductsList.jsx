@@ -1,13 +1,13 @@
 import React, { useEffect, useState } from "react";
 import './ProductsList.css'
-
+import { BASE_URL } from "../api.js";
 
 const ProductsList = () => {
 
 
 const [allproducts, setAllProducts] = useState([]);
 const getInfo = async () =>{
-  await fetch('https://vshop-backend-g1e4-qnp2u77tm.vercel.app/allproducts')
+  await fetch(`${BASE_URL}/allproducts`)
  .then((res)=>res.json())
  .then((data)=>{setAllProducts(data)});
 }
@@ -16,7 +16,7 @@ useEffect(()=>{
 },[])
 
 const remove_Product = async (id) =>{
-  await fetch('https://vshop-backend-g1e4-qnp2u77tm.vercel.app/removeproduct',
+  await fetch(`${BASE_URL}/removeproduct`,
     {
       method: "DELETE",
       headers: {
